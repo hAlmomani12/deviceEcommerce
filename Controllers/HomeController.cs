@@ -2,7 +2,7 @@
 using ecomerce1.Models;
 using ecomerce1.Services;
 using Microsoft.AspNetCore.Mvc;
-
+//kkkkkkkkkkkkk
 namespace ecomerce1.Controllers
 {
     public class HomeController : Controller
